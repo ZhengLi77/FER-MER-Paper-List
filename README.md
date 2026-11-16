@@ -17,6 +17,7 @@
 | Context Aware Multi-cue Model for Facial Expression Recognition | [IEEE Transactions on Affective Computing](https://ieeexplore.ieee.org/document/11740140) | 2026-10 | Null |
 | From Uncertainty to Certainty: A Robust Dynamic Facial Expression Recognition Framework via Dynamic Uncertainty Constraint Modeling | [IEEE Transactions on Multimedia](https://ieeexplore.ieee.org/abstract/document/11698660) | 2026-09 | Null |
 | AUAnimation: Semantically-Controllable Facial Animation From a Static Image | [IEEE Transactions on Affective Computing](https://ieeexplore.ieee.org/document/11702529) | 2026-09 | Null |
+| Bidirectional Learning of Facial Action Units and Expressions via Structured Semantic Mapping across Heterogeneous Datasets | [IEEE Transactions on Affective Computing](https://ieeexplore.ieee.org/abstract/document/11653010) | 2026-08 | [code](https://github.com/MSA-LMC/SSM) |
 | FER-FL: Robust federated learning for facial expression recognition in heterogeneous environments | [Pattern Recognition](https://www.sciencedirect.com/science/article/pii/S0031320326015116) | 2026-08 | Null | 
 | Emotion Diffusion Classifier With Adaptive Margin Discrepancy Training for Facial Expression Recognition | [IEEE Transactions on Affective Computing](https://ieeexplore.ieee.org/document/11668687) | 2026-08 | Null |
 | FER20E: An Extended Facial Expression Recognition Dataset with 20 Discrete Emotions | [IEEE Transactions on Image Processing](https://ieeexplore.ieee.org/document/11653556) | 2026-08 | [code](https://github.com/akstheme/FER20E) |
